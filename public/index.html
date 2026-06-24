@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocaleInfo — World Locales Reference</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>LocaleInfo</h1>
+    <p class="subtitle">World Locales Reference</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input
+        type="search"
+        id="search"
+        placeholder="Search by locale code, language, or country…"
+        autocomplete="off"
+      />
+      <span id="count" class="count"></span>
+    </div>
+
+    <div id="loading" class="message">Loading locales…</div>
+    <div id="error" class="message error hidden"></div>
+    <div id="empty" class="message hidden">No locales match your search.</div>
+
+    <div class="table-wrapper">
+      <table id="locales-table" class="hidden">
+        <thead>
+          <tr>
+            <th>Flag</th>
+            <th>Locale</th>
+            <th>Language</th>
+            <th>Country</th>
+            <th>Capital</th>
+            <th>Currency</th>
+            <th>TLD</th>
+            <th>Timezone</th>
+          </tr>
+        </thead>
+        <tbody id="locales-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
